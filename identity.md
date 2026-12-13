@@ -1,5 +1,7 @@
+---
 layout: page
-title: "IDENTITY"
-permalink: /identity
+title: IDENTITY
+permalink: /identity/
+---
 
 # IDENTITY
