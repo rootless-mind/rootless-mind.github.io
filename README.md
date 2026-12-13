@@ -7,4 +7,4 @@ INDEPENDENT RESEARCH / 001
 OBSERVE. QUESTION. DECODE. CREATE.
 NO PERMISSION REQUIRED.
 
-[Link to another page](./IDENTITY.html).
+[Link to another page](./identity.html).
