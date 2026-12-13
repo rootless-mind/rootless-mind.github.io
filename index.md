@@ -1,1 +1,10 @@
-# Start
+INDEPENDENT RESEARCH / 001
+
+# rootless.mind
+### FIELD NOTES FROM OUTSIDE THE SYSTEM
+
+
+OBSERVE. QUESTION. DECODE. CREATE.
+NO PERMISSION REQUIRED.
+
+[Link to another page](./identity.html).
