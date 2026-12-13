@@ -1,8 +1,3 @@
----
-layout: default
----
-
-
 INDEPENDENT RESEARCH / 001
 
 # rootless.mind
