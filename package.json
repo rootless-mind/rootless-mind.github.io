@@ -20,5 +20,8 @@
   "homepage": "https://github.com/rootless-mind/rootless-mind.github.io#readme",
   "dependencies": {
     "astro": "^7.5.1"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
